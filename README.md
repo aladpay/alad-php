@@ -56,6 +56,16 @@ if (\Alad\Webhook::isPaid($event)) {
 
 Webhooks are not yet signed — confirm with `getCheckout()` before fulfilling.
 
+## Examples
+
+- [`examples/quickstart.php`](examples/quickstart.php) — create, fetch and verify from a script.
+- [`examples/shop/index.php`](examples/shop/index.php) — a single-file web shop with a pay button,
+  success page, webhook handler and a `/verify` endpoint.
+
+```bash
+ALAD_API_KEY=lk_test_... PUBLIC_URL=https://your-tunnel.example php -S localhost:8000 examples/shop/index.php
+```
+
 ## License
 
 MIT
